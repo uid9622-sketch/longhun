@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "LongHun"
+authors:
+  - family-names: "Zhuge"
+    given-names: "Xin"
+    alias: "UID9622"
+    affiliation: "Ruian Shimeng Technology Co., Ltd."
+    email: "longhun9622@icloud.com"
+type: software
+license: "CC-BY-4.0"
+version: "1.0"
+date-released: "2026-11-29"
+url: "https://github.com/uid9622-sketch/longhun"
+repository-code: "https://github.com/uid9622-sketch/longhun"
+contact:
+  - email: "longhun9622@icloud.com"
+    affiliation: "Ruian Shimeng Technology Co., Ltd."
+keywords:
+  - "LongHun"
+  - "digital sovereignty"
+  - "open research"
+  - "computation academy"
+abstract: >
+  LongHun (龍魂) public repository: principles, papers, and shared research
+  materials under Creative Commons Attribution 4.0 International (CC BY 4.0).

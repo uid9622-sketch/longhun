@@ -1,32 +1,93 @@
-# Licensing notice
+# License notice
 
-**SPDX-License-Identifier: CC-BY-4.0**
+**SPDX-License-Identifier:** `CC-BY-4.0`
 
-All original content in this repository—including documents, papers, formulas,
-data, and code—is licensed under **Creative Commons Attribution 4.0 International
-(CC BY 4.0)**, unless a file is explicitly identified as third-party material.
+Unless a file is marked as third-party material, all original content in this
+repository—documents, papers, formulas, data, and code—is licensed under
+**Creative Commons Attribution 4.0 International (CC BY 4.0)**.
 
-The complete legal license text is in [LICENSE](LICENSE). License information:
-https://creativecommons.org/licenses/by/4.0/
+| | |
+|:--|:--|
+| Full legal text | [LICENSE](LICENSE) |
+| Deed (plain English) | https://creativecommons.org/licenses/by/4.0/ |
+| Legal code | https://creativecommons.org/licenses/by/4.0/legalcode |
 
-## Attribution
+---
 
-When sharing or adapting repository content, provide appropriate attribution to
-**Zhuge Xin / UID9622 / LongHun**, retain a link to this repository and the CC BY
-4.0 license, and indicate whether changes were made.
+## You are free to
 
-## Supersession and scope
+- **Share** — copy and redistribute the material in any medium or format
+- **Adapt** — remix, transform, and build upon the material for any purpose,
+  including commercially
 
-1. This notice and `LICENSE` supersede earlier repository or in-file licensing
-   declarations, including CC BY-NC-SA 4.0, MulanPSL v2, “All Rights Reserved,”
-   and custom redistribution or commercial-use restrictions. Historical text is
-   preserved for provenance, but those earlier terms no longer govern this
-   repository's original content.
-2. Ethical guidelines, attribution requests, DNA records, seals, and community
-   norms do not impose additional license restrictions beyond CC BY 4.0.
-3. Third-party material remains subject to its own license. Nothing here grants
-   rights that the repository maintainers do not hold.
-4. Patent and trademark rights are not granted by CC BY 4.0.
+## Under the following terms
 
-Copyright (c) 2026 Ruian Shimeng Technology Co., Ltd. and respective contributors.
-Contact: uid9622@petalmail.com
+- **Attribution** — give appropriate credit, link to the license, and say if
+  changes were made. Do this in any reasonable way, but not in a way that
+  suggests the licensor endorses you or your use.
+
+No additional restrictions. You may not apply legal terms or technical measures
+that legally stop others from doing what the license allows.
+
+---
+
+## How to attribute
+
+Recommended credit (Title · Author · Source · License):
+
+> **LongHun (龍魂)** by Zhuge Xin / UID9622,
+> © 2026 Ruian Shimeng Technology Co., Ltd.,
+> licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+> Source: https://github.com/uid9622-sketch/longhun
+> *[Indicate changes if you adapted the material.]*
+
+Shorter form:
+
+> LongHun / Zhuge Xin (UID9622) · CC BY 4.0 · https://github.com/uid9622-sketch/longhun
+
+---
+
+## How to cite
+
+```bibtex
+@misc{longhun2026,
+  author       = {Zhuge, Xin},
+  title        = {LongHun},
+  year         = {2026},
+  publisher    = {GitHub},
+  howpublished = {\url{https://github.com/uid9622-sketch/longhun}},
+  note         = {Licensed under CC BY 4.0}
+}
+```
+
+Plain text:
+
+> Zhuge, Xin. (2026). *LongHun (龍魂)*. GitHub.
+> https://github.com/uid9622-sketch/longhun (CC BY 4.0).
+
+Machine-readable metadata: [CITATION.cff](CITATION.cff)
+
+---
+
+## Scope
+
+1. This notice and `LICENSE` **supersede** earlier licensing statements for
+   original content in this repository (including CC BY-NC-SA 4.0, MulanPSL v2,
+   “All Rights Reserved,” and custom commercial-use restrictions). Older text may
+   remain for provenance only; it no longer governs reuse here.
+2. Ethical guidelines, DNA seals, and community norms are **requests**, not extra
+   license conditions beyond CC BY 4.0.
+3. Third-party material stays under its own license.
+4. CC BY 4.0 does **not** grant patent or trademark rights.
+
+---
+
+## Contact
+
+| | |
+|:--|:--|
+| Copyright | © 2026 Ruian Shimeng Technology Co., Ltd. and contributors |
+| Public email (**only**) | [longhun9622@icloud.com](mailto:longhun9622@icloud.com) |
+| Issues | https://github.com/uid9622-sketch/longhun/issues |
+
+中文摘要：[许可证声明.md](许可证声明.md)

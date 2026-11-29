@@ -174,6 +174,6 @@ not only the fix.
 
 ---
 
-*LongHun — 龍魂 · Ruian Shimeng Technology Co., Ltd. · uid9622@petalmail.com*
+*LongHun — 龍魂 · Ruian Shimeng Technology Co., Ltd. · longhun9622@icloud.com*
 
 <!-- DNA: #龍芯⚡️丙午·己亥·己丑·壬申·䷉履-文档-创建-9fad1199 -->

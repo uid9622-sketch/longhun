@@ -109,7 +109,7 @@ legal entity:
 | Registration authority | Ruian Municipal Market Supervision Administration |
 | Registered location | Ruian, Wenzhou, Zhejiang, China *(street address withheld for privacy)* |
 | Business scope (summary) | Software development; artificial-intelligence application software; network and information-security software; blockchain-related software and services; technical development, consulting, transfer and promotion; software outsourcing and sales |
-| Public contact | uid9622@petalmail.com |
+| Public contact | longhun9622@icloud.com |
 
 The Unified Social Credit Code is a public registry identifier. Personal contact details
 of individuals are deliberately not published here.
@@ -136,9 +136,14 @@ control, and Git history does not replace independent backups, hashes, or signat
 ## Licensing
 
 All original content in this repository is licensed under **Creative Commons
-Attribution 4.0 International (CC BY 4.0)**. The full legal text is in
-[LICENSE](LICENSE); scope, attribution, and supersession of earlier notices are stated
-in [LICENSE-NOTICE.md](LICENSE-NOTICE.md).
+Attribution 4.0 International (CC BY 4.0)**.
+
+| | |
+|:--|:--|
+| Full legal text | [LICENSE](LICENSE) |
+| English notice | [LICENSE-NOTICE.md](LICENSE-NOTICE.md) |
+| 中文声明 | [许可证声明.md](许可证声明.md) |
+| Cite this repo | [CITATION.cff](CITATION.cff) |
 
 Third-party material remains under its own license. Nothing here relicenses external
 repositories or grants rights beyond those held by the respective rights holders.
@@ -156,7 +161,7 @@ repositories or grants rights beyond those held by the respective rights holders
 
 ## Contact
 
-- Email: uid9622@petalmail.com
+- Public email (**only**): [longhun9622@icloud.com](mailto:longhun9622@icloud.com)
 - Issue tracker: this repository
 
 If something in this repository overstates what the system does, that is a defect. Please
