@@ -20,10 +20,11 @@
 ### 本篇整改要点
 
 - local_decision: **CONDITIONAL_PASS**
-- hypothesis_result: CONDITIONAL_SUPPORT — test MAPE=1.3133（比例）<1.5 门槛；评估仅用模型 predictions_test；E05/E11/E07 不得充当预测器评估
+- hypothesis_result: CONDITIONAL_SUPPORT — test MAPE=1.3133（比例）<1.5 工程门槛；主评估=`predictions_test`（含 hist 行）；E05/E11/E07 **实验文件**不作 R10 PRIMARY；**hist:E07 未进训练，但仍计入测试评估**
 - MAPE: **1.313313（比例）** = 131.33% 相对误差；不是把 1.3133 当成 1.3133%
 - PRIMARY 实验: `CA_R10_resource_predictor.json`
-- 已移出评估: `EXP-CA-R3-E05-BATCH`, `EXP-CA-R3-E11-SCHED`, `EXP-CA-R3-E07-INDEX`
+- 非 PRIMARY 实验文件: `EXP-CA-R3-E05-BATCH`, `EXP-CA-R3-E11-SCHED`, `EXP-CA-R3-E07-INDEX`（**注意**: `hist:EXP-CA-R3-E07-INDEX` 仍在下方评估表）
+- hist:E07 状态: **未进训练，但仍计入测试评估**
 
 ### predictions_test（主评估表）
 
@@ -54,9 +55,23 @@
 
 - MAPE 定义: 比例 mean(|pred-actual|/actual)；**1.3133 ≈ 131.33%**
 - 预定义工程门槛: `< 1.5` → 故仍记 CONDITIONAL_PASS
-- 朴素常数基线 MAPE: **52.1347**；beats_naive=True
+- 朴素常数基线 MAPE（历史·测试均值拟合）: **52.1347**；**beats_naive=WITHDRAWN**（泄漏比较无效；≠已证更差）
+- 合规 train-only 常数基线: **MISSING**
+- CONDITIONAL_PASS 仅绑定门槛 `<1.5`，不表示优于基线
 - 可用于: 同机合成负载相对排序的粗估计, 在预定义门槛下的条件通过记录
 - 不可用于: 硬实时截止保证, 跨机/跨硬件预算, ENERGY/GPU 决策（UNKNOWN）, 单次微秒级绝对时延承诺
+
+## 0.3 Baseline Errata（2026-11-29 · 基线对账勘误）
+
+- DNA: `#龍芯⚡️2026-11-29-R10-BASELINE-ERRATA-UID9622`
+- CONFIRM: `#CONFIRM🌌9622-ONLY-ONCE🧬LK9X-772Z`
+- Cursor 协作: `9d0827b1-9af8-499d-8680-67ff7e260b76`
+- 证据: `EVIDENCE/MICRO_LOOP_COMPUTATION_ACADEMY_REMAINING_WORK_20261129/R10_MAPE基线对账_20261129.md` · `R10_基线勘误_20261129.json`
+- **MAPE 单位**: 模型 1.313313… 与历史常数基线 52.134687… **均为比例**，同一 11 条 `predictions_test` 复算一致。
+- **beats_naive /「模型优于基线」**: **WITHDRAWN**。历史常数由**测试集 actual 均值**拟合（标签泄漏）；算术 True 不作有效优势结论；**不得**改写成「已证明更差」。
+- **合规 train-only 常数基线**: **MISSING**（训练 actual 未存档；禁止用测试标签顶替；禁止为补数重测）。
+- **hist:EXP-CA-R3-E07-INDEX**: **未进训练，但仍计入测试评估**；无事先排除证据则保留该测试行。
+- **CONDITIONAL_PASS 含义收窄**: 仅表示预设工程门槛 `test MAPE(ratio)<1.5`；**不是**优于基线、高精度、跨设备、硬实时或能耗预测就绪。
 
 ## Abstract
 
@@ -125,7 +140,7 @@ log λ̂ = w·φ(n,ops,kind)；φ=[1,log2 n,log2 ops,kind_id,ops/n]；ridge(λ=1
     "test_rmse_log": 0.9442769842644303,
     "hist_points_absorbed": 6
   },
-  "hypothesis_result": "CONDITIONAL_SUPPORT — 本机微基准可预测相对时延；跨机/ENERGY仍 UNKNOWN",
+  "hypothesis_result": "CONDITIONAL_SUPPORT — MAPE(ratio)<1.5 only; beats_naive WITHDRAWN; 跨机/ENERGY仍 UNKNOWN",
   "model_path": "15_LABS/计算科学学院_001/models/CA_R10_resource_predictor.json",
   "originality_claim": "FORBIDDEN — ridge/log 回归为经典方法",
   "finished_at": "2026-11-29T14:04:29.054184+08:00"
@@ -150,11 +165,11 @@ log λ̂ = w·φ(n,ops,kind)；φ=[1,log2 n,log2 ops,kind_id,ops/n]；ridge(λ=1
 
 ## 8. Conclusion
 
-决策：**CONDITIONAL_PASS**。后续：扩大真实任务负载、补 ENERGY 计量、将预测器接入调度器（R01/R03）做闭环。
+决策：**CONDITIONAL_PASS**（仅 MAPE<1.5 工程门槛；基线优势结论已撤回）。后续：扩大真实任务负载、补 ENERGY 计量、将预测器接入调度器（R01/R03）做闭环；补存 train actual 后方可重做合规基线比较。
 
 ## Appendix · Reproducibility
 
 - Lab: `15_LABS/计算科学学院_001/`
-- Evidence: `LOCAL:longhun-ide/EVIDENCE/MICRO_LOOP_COMPUTATION_ACADEMY_FINALE_20261129`
+- Evidence: `/Users/zuimeidedeyihan/longhun-ide/EVIDENCE/MICRO_LOOP_COMPUTATION_ACADEMY_FINALE_20261129`
 - Study JSON: `research/CA-R10.json`
 - generated_at: 2026-11-29T14:04:29.082378+08:00
