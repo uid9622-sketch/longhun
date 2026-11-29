@@ -1,0 +1,18 @@
+{
+  "DNA": "#龍芯⚡️2026-11-29-COMPUTATION-ACADEMY-REMAINING-WORK-UID9622",
+  "CONFIRM": "#CONFIRM🌌9622-ONLY-ONCE🧬LK9X-772Z",
+  "cursor_collab_id": "9d0827b1-9af8-499d-8680-67ff7e260b76",
+  "warmup": "多数 bench 无显式预热或仅 0–3 次；E04=20000 loops 累计",
+  "timer": "time.perf_counter + process_time；无绑核/无关 Turbo",
+  "distribution": "单点墙钟，无多次独立试验分布",
+  "independent_audit_receipt": "NOT_PRESENT — 无 P05 独立审查回执；不得写已独立审计",
+  "paths": {
+    "lab": "15_LABS/计算科学学院_001/",
+    "experiments": "15_LABS/计算科学学院_001/experiments/",
+    "r10_model": "15_LABS/计算科学学院_001/models/CA_R10_resource_predictor.json",
+    "ownership": "15_LABS/计算科学学院_001/reports/EXPERIMENT_OWNERSHIP.json",
+    "remaining": "EVIDENCE/MICRO_LOOP_COMPUTATION_ACADEMY_REMAINING_WORK_20261129/",
+    "n5_reconcile": "EVIDENCE/MICRO_LOOP_COMPUTATION_ACADEMY_SPARSE_N5_RECONCILE_20261129/"
+  },
+  "updated_at": "2026-11-29T14:44:11.567829+08:00"
+}

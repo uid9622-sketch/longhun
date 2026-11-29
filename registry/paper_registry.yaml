@@ -44,3 +44,13 @@ papers:
     current_version: "UNASSIGNED"
     status: "DRAFT"
     repository_storage: "STRUCTURE_ONLY"
+
+  - id: "PAPER-CA-001"
+    name: "Computation Academy R01-R10"
+    path: "papers/COMPUTATION_ACADEMY"
+    current_version: "v0.1"
+    status: "MIXED_CONDITIONAL"
+    repository_storage: "MANUSCRIPTS_PLUS_PUBLIC_SAFE_META"
+    experiments_status: "LOCAL_PRIMARY_PRIVATE_CORE"
+    notes: "Public mirror of academy papers; R05/R07 CONDITIONAL_FAIL; MAPE is ratio; no originality claims."
+

@@ -1,0 +1,48 @@
+{
+  "DNA": "#龍芯⚡️2026-11-29-COMPUTATION-ACADEMY-REMAINING-WORK-UID9622",
+  "CONFIRM": "#CONFIRM🌌9622-ONLY-ONCE🧬LK9X-772Z",
+  "cursor_collab_id": "9d0827b1-9af8-499d-8680-67ff7e260b76",
+  "items": [
+    {
+      "paper": "CA-R07",
+      "claim": "稀疏格式/SpMV 背景",
+      "source": "https://en.wikipedia.org/wiki/Sparse_matrix",
+      "support_level": "BACKGROUND_ONLY",
+      "note": "百科不作核心学术证据"
+    },
+    {
+      "paper": "CA-R07",
+      "claim": "稀疏 MoE / 动态稀疏训练背景",
+      "source": "https://arxiv.org/abs/1701.06538",
+      "support_level": "BACKGROUND_RELATED",
+      "note": "更贴近 MoE，不是本仓库 SpMV 加速的直接证据；不得支撑 E04 加速主张"
+    },
+    {
+      "paper": "CA-R10",
+      "claim": "Roofline 性能模型背景",
+      "source": "https://en.wikipedia.org/wiki/Roofline_model",
+      "support_level": "BACKGROUND_ONLY"
+    },
+    {
+      "paper": "CA-R10",
+      "claim": "Roofline 原论文线索",
+      "source": "https://doi.org/10.1145/1498765.1498785",
+      "support_level": "CITATION_NEEDS_FULL_BIBLIO",
+      "note": "需补作者/题名/年份完整书目；本轮未下全文核验论断映射"
+    },
+    {
+      "paper": "CA-R02",
+      "claim": "自调整/增量计算背景",
+      "source": "Self-adjusting computation (Acar) — 页面声明级",
+      "support_level": "DECLARED_NOT_VERIFIED_LINK"
+    },
+    {
+      "paper": "CA-R04",
+      "claim": "Banach 不动点",
+      "source": "经典分析教材/百科级声明",
+      "support_level": "BACKGROUND_ONLY",
+      "note": "本仓库未给出 q 与误差界证明"
+    }
+  ],
+  "updated_at": "2026-11-29T14:44:11.567829+08:00"
+}

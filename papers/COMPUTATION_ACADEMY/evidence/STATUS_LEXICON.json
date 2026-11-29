@@ -1,0 +1,16 @@
+{
+  "DNA": "#龍芯⚡️2026-11-29-COMPUTATION-ACADEMY-AUDIT-REMEDIATE-UID9622",
+  "CONFIRM": "#CONFIRM🌌9622-ONLY-ONCE🧬LK9X-772Z",
+  "notion_Status": {
+    "EXECUTED": "已执行/已落页（过程态），不是验收通过",
+    "PASSED": "仅当本地 local_decision 明确 PASS 且证据闭合时才可考虑映射",
+    "FAILED": "可映射本地 FAIL / CONDITIONAL_FAIL（可选）"
+  },
+  "local_decision": {
+    "CONDITIONAL_PASS": "有支持证据但有明确缺口/近似/范围限制",
+    "CONDITIONAL_FAIL": "关键假设被数据驳回（可仍有正确性分项通过）",
+    "FAILED": "硬失败",
+    "PASSED": "完整通过（本轮学院未使用）"
+  },
+  "mapping_policy": "Notion 缺 CONDITIONAL_* 枚举 → 任务库保持 EXECUTED；正文写 local_decision"
+}

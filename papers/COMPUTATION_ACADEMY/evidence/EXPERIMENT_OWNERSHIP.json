@@ -1,0 +1,83 @@
+{
+  "DNA": "#龍芯⚡️2026-11-29-COMPUTATION-ACADEMY-AUDIT-REMEDIATE-UID9622",
+  "CONFIRM": "#CONFIRM🌌9622-ONLY-ONCE🧬LK9X-772Z",
+  "updated_at": "2026-11-29T14:31:27.213883+08:00",
+  "rule": "一份实验只有一个 PRIMARY 论文；CITED 不得再报为独立主证",
+  "ownership": {
+    "EXP-CA-R2-E01-CACHE": {
+      "primary": "CA-R02",
+      "cited_by": [
+        "CA-R06"
+      ],
+      "note": "缓存热路径；R06 仅引用作复用键侧证，不作独立速度主证"
+    },
+    "EXP-CA-R2-E02-INCREMENTAL-CACHE-NORMALIZE": {
+      "primary": "CA-R02",
+      "cited_by": [],
+      "note": "增量/缓存归一；语义依赖图仍未建（主题缺口保留）"
+    },
+    "EXP-CA-R2-E09-EARLY-STOP-F29": {
+      "primary": "CA-R01",
+      "cited_by": [
+        "CA-R04"
+      ],
+      "note": "早停容差；R04 引用时不得当作 Banach q 证明"
+    },
+    "EXP-CA-R3-E03-PRUNING": {
+      "primary": "CA-R05",
+      "cited_by": [],
+      "note": "结果集合不等价；本机测时延变长 → 不得宣称加速"
+    },
+    "EXP-CA-R3-E04-SPARSE": {
+      "primary": "CA-R07",
+      "cited_by": [],
+      "note": "5×5 nnz=10：稀疏更慢；正确性 EXACT_MATCH；加速假设 REJECTED"
+    },
+    "EXP-CA-R3-E05-BATCH": {
+      "primary": "CA-R09",
+      "cited_by": [],
+      "note": "批归一加速主证"
+    },
+    "EXP-CA-R3-E06-QUANT": {
+      "primary": "CA-R08",
+      "cited_by": [],
+      "note": "float32 误差有界；时延变长 → 加速假设 REJECTED"
+    },
+    "EXP-CA-R3-E07-INDEX": {
+      "primary": "CA-EFF",
+      "cited_by": [],
+      "note": "效率专题索引；不得充当 R10 预测器评估"
+    },
+    "EXP-CA-R3-E08-APPROX": {
+      "primary": "CA-EFF",
+      "cited_by": [],
+      "note": "近似路径效率专题"
+    },
+    "EXP-CA-R3-E10-DEDUP": {
+      "primary": "CA-R06",
+      "cited_by": [
+        "CA-R02"
+      ],
+      "note": "哈希去重；本机略慢；复用键缺环境/版本字段"
+    },
+    "EXP-CA-R3-E11-SCHED": {
+      "primary": "CA-R01",
+      "cited_by": [
+        "CA-R09"
+      ],
+      "note": "主目标=流时间(fifo_flow→sjf_flow)；墙钟变长≠失败。R09 仅引用，不作第二主证"
+    },
+    "EXP-CA-R3-E12-ROUTE": {
+      "primary": "CA-R03",
+      "cited_by": [
+        "CA-R01"
+      ],
+      "note": "阈值路由主证归 R03；R01 仅作调度组合引用，禁止双报为两篇独立路由实验"
+    },
+    "CA_R10_resource_predictor.json": {
+      "primary": "CA-R10",
+      "cited_by": [],
+      "note": "R10 唯一主评估；MAPE 为比例 mean(|e|/y)，非百分数"
+    }
+  }
+}

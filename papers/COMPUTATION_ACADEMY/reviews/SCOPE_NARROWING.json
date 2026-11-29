@@ -1,0 +1,90 @@
+{
+  "DNA": "#龍芯⚡️2026-11-29-COMPUTATION-ACADEMY-REMAINING-WORK-UID9622",
+  "CONFIRM": "#CONFIRM🌌9622-ONLY-ONCE🧬LK9X-772Z",
+  "cursor_collab_id": "9d0827b1-9af8-499d-8680-67ff7e260b76",
+  "scope": {
+    "CA-R02": {
+      "scope_narrowed_to": "缓存/归一化复用（cache reuse），非完整语义增量",
+      "not_covered": [
+        "语义依赖图",
+        "变更传播",
+        "增量—全量一致性证明"
+      ],
+      "local_decision": "CONDITIONAL_PASS",
+      "title_note": "题名保留历史；验收口径收窄为 cache reuse"
+    },
+    "CA-R03": {
+      "scope_narrowed_to": "阈值捷径 vs 始终跑完整 F05 的近似路由微基准",
+      "not_covered": [
+        "阈值标定规程",
+        "错路由代价模型",
+        "回退规则完备",
+        "真实多模型路由拓扑"
+      ],
+      "threshold_basis": "DECLARED_INCOMPLETE — 现有实现为固定阈值捷径，非学习标定",
+      "local_decision": "CONDITIONAL_PASS"
+    },
+    "CA-R04": {
+      "scope_narrowed_to": "经验早停（tol）降低迭代次数的观察",
+      "not_covered": [
+        "Banach 收缩系数 q 的实测/证明",
+        "误差界推导",
+        "不动点唯一性证明"
+      ],
+      "theory_status": "UNPROVEN",
+      "local_decision": "CONDITIONAL_PASS"
+    },
+    "CA-R05": {
+      "scope_narrowed_to": "工作集剪枝改变结果集合的演示（非等价优化）",
+      "epsilon_definition": "NOT_DEFINED — 无任务质量/召回指标；维持 CONDITIONAL_FAIL",
+      "local_decision": "CONDITIONAL_FAIL",
+      "forbidden_claim": "等价优化 / 无损剪枝"
+    },
+    "CA-R06": {
+      "scope_narrowed_to": "缓存命中加速 + 哈希去重微基准（非证明计算正确）",
+      "reuse_key_current": "H(algo, params, input)",
+      "reuse_key_missing": [
+        "env",
+        "deps",
+        "version",
+        "formula_authority",
+        "dtype"
+      ],
+      "verified": "result hash equality on cache hit / dedup path",
+      "not_verified": "密码学可验证计算 / 过程证明",
+      "local_decision": "CONDITIONAL_PASS"
+    },
+    "CA-R07": {
+      "scope_narrowed_to": "静态 SpMV 微基准（非动态稀疏重构）",
+      "dynamic_reconfiguration": "NOT_MEASURED",
+      "local_decision": "CONDITIONAL_FAIL",
+      "primary": "A_E04 NumPy dense vs python+np.zeros sparse"
+    },
+    "CA-R08": {
+      "scope_narrowed_to": "F13 float32 相对 float64 的 max_abs_error 有界",
+      "error_criterion": "max_abs_error on tested vector; APPROXIMATE_vs_EXACT",
+      "latency_claim": "REJECTED",
+      "energy_claim": "UNKNOWN/NOT_CLAIMED",
+      "local_decision": "CONDITIONAL_PASS"
+    },
+    "CA-R09": {
+      "scope_narrowed_to": "批归一（E05）加速；SJF 仅引用 R01",
+      "pipeline": "完整多阶段流水线 NOT_BUILT",
+      "local_decision": "CONDITIONAL_PASS"
+    },
+    "CA-R01": {
+      "metrics_split": {
+        "flow_time": "PRIMARY success metric for E11",
+        "wall_clock_execution_time": "实现开销，非调度目标",
+        "single_task_latency": "未单独作为主证"
+      },
+      "local_decision": "CONDITIONAL_PASS"
+    },
+    "CA-R10": {
+      "scope_narrowed_to": "同机合成负载 ridge-log 时延粗估计",
+      "local_decision": "CONDITIONAL_PASS",
+      "gate": "test MAPE(ratio) < 1.5 预定义工程门槛"
+    }
+  },
+  "updated_at": "2026-11-29T14:44:11.567829+08:00"
+}

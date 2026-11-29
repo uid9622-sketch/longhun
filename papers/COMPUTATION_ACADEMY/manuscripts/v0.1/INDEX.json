@@ -1,0 +1,68 @@
+{
+  "DNA": "#龍芯⚡️2026-11-29-COMPUTATION-ACADEMY-FINALE-UID9622",
+  "CONFIRM": "#CONFIRM🌌9622-ONLY-ONCE🧬LK9X-772Z",
+  "papers": [
+    {
+      "research_id": "CA-R01",
+      "title_zh": "自适应计算调度",
+      "title_en": "Adaptive Computation Scheduling",
+      "path": "papers/CA-R01_Adaptive_Computation_Scheduling.md"
+    },
+    {
+      "research_id": "CA-R02",
+      "title_zh": "语义增量计算",
+      "title_en": "Semantic Incremental Computation",
+      "path": "papers/CA-R02_Semantic_Incremental_Computation.md"
+    },
+    {
+      "research_id": "CA-R03",
+      "title_zh": "跨模型任务路由",
+      "title_en": "Cross-Model Task Routing",
+      "path": "papers/CA-R03_Cross-Model_Task_Routing.md"
+    },
+    {
+      "research_id": "CA-R04",
+      "title_zh": "不动点收敛检测",
+      "title_en": "Fixed-Point Convergence Detection",
+      "path": "papers/CA-R04_Fixed-Point_Convergence_Detection.md"
+    },
+    {
+      "research_id": "CA-R05",
+      "title_zh": "知识图谱剪枝",
+      "title_en": "Knowledge Graph Pruning",
+      "path": "papers/CA-R05_Knowledge_Graph_Pruning.md"
+    },
+    {
+      "research_id": "CA-R06",
+      "title_zh": "可信计算结果复用",
+      "title_en": "Verifiable Computation Reuse",
+      "path": "papers/CA-R06_Verifiable_Computation_Reuse.md"
+    },
+    {
+      "research_id": "CA-R07",
+      "title_zh": "动态稀疏计算",
+      "title_en": "Dynamic Sparse Computation",
+      "path": "papers/CA-R07_Dynamic_Sparse_Computation.md"
+    },
+    {
+      "research_id": "CA-R08",
+      "title_zh": "自适应精度计算",
+      "title_en": "Adaptive Precision Computation",
+      "path": "papers/CA-R08_Adaptive_Precision_Computation.md"
+    },
+    {
+      "research_id": "CA-R09",
+      "title_zh": "多任务流水线优化",
+      "title_en": "Multi-Task Pipeline Optimization",
+      "path": "papers/CA-R09_Multi-Task_Pipeline_Optimization.md"
+    },
+    {
+      "research_id": "CA-R10",
+      "title_zh": "计算资源预测",
+      "title_en": "Computational Resource Prediction",
+      "path": "papers/CA-R10_Computational_Resource_Prediction.md"
+    }
+  ],
+  "originality_claim": "FORBIDDEN",
+  "created_at": "2026-11-29T14:04:29.082694+08:00"
+}

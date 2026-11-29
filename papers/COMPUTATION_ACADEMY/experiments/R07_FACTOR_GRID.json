@@ -1,0 +1,42 @@
+{
+  "DNA": "#龍芯⚡️2026-11-29-COMPUTATION-ACADEMY-REMAINING-WORK-UID9622",
+  "CONFIRM": "#CONFIRM🌌9622-ONLY-ONCE🧬LK9X-772Z",
+  "cursor_collab_id": "9d0827b1-9af8-499d-8680-67ff7e260b76",
+  "finished_at": "2026-11-29T14:44:41.265577+08:00",
+  "correction": "A2 alone does NOT flip to sparse-win; earlier single-factor flip claim OVERSTATED vs C",
+  "matrix": "E04 wuxing nnz=10",
+  "loops": 20000,
+  "dynamic_reconfiguration": "NOT_MEASURED",
+  "rows": {
+    "A_denseNP_sparseNPzeros": {
+      "dense_s": 0.007352000000537373,
+      "sparse_s": 0.02296408300026087,
+      "speedup_dense_over_sparse": 0.32015212627710216,
+      "sparse_faster": false
+    },
+    "A2_densePYnd_sparseNPzeros": {
+      "dense_s": 0.01539875000162283,
+      "sparse_s": 0.023040000000037253,
+      "speedup_dense_over_sparse": 0.6683485243749102,
+      "sparse_faster": false
+    },
+    "A3_densePYnd_sparseListThenNP": {
+      "dense_s": 0.015624958999978844,
+      "sparse_s": 0.015264749999914784,
+      "speedup_dense_over_sparse": 1.023597438547377,
+      "sparse_faster": true
+    },
+    "A4_densePYlist_sparseList": {
+      "dense_s": 0.025282125003286637,
+      "sparse_s": 0.011632875000941567,
+      "speedup_dense_over_sparse": 2.1733341930726753,
+      "sparse_faster": true
+    }
+  },
+  "verdict": {
+    "primary_A": "sparse slower vs NumPy dense — R07 speedup REJECTED unchanged",
+    "A2": "sparse still slower when sparse fixed as np.zeros — dense-only change insufficient to flip",
+    "A4": "dual pure-python list can make sparse faster — multi-factor (dense+sparse containers)",
+    "safe_statement": "实现/后端配置显著影响结果；严格单因素仅改稠密且稀疏仍为 np.zeros 时，本机未观察到加速翻转"
+  }
+}
